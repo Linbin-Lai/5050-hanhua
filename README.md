@@ -32,7 +32,7 @@
     <td align="center" width="20%">
       <a href="games/Tenebris-Somnia/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121510/61f3fb4ddb5387876aa498f621386e1d4442c219/header.jpg?t=1792175122" alt="Tenebris Somnia 游戏封面" width="180"></a><br>
       <strong>3. Tenebris Somnia</strong><br>
-      <sub><a href="games/Tenebris-Somnia/">查看详情（88 次下载）</a></sub>
+      <sub><a href="games/Tenebris-Somnia/">查看详情（91 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Giggleland/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370490/b11309f0d80c4e425b070dbaafd45acdf3b8e33b/header_alt_assets_0.jpg?t=1794319433" alt="Giggleland（危笑乐园） 游戏封面" width="180"></a><br>
@@ -64,7 +64,7 @@
     <td align="center" width="20%">
       <a href="games/The-Skin-Stapler/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4310610/5147848411ce0dfd06d88513572a98e334a3fd74/header.jpg?t=1786367666" alt="The Skin Stapler（缝皮杀手） 游戏封面" width="180"></a><br>
       <strong>9. The Skin Stapler（缝皮杀手）</strong><br>
-      <sub><a href="games/The-Skin-Stapler/">查看详情（13 次下载）</a></sub>
+      <sub><a href="games/The-Skin-Stapler/">查看详情（14 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Agent-64-Spies-Never-Die/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574480/f281ff155778294664365fbcedc884319ed172fd/header.jpg?t=1786538539" alt="Agent 64: Spies Never Die 游戏封面" width="180"></a><br>
