@@ -67,9 +67,9 @@
       <sub><a href="games/The-Skin-Stapler/">查看详情（14 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
-      <a href="games/Agent-64-Spies-Never-Die/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574480/f281ff155778294664365fbcedc884319ed172fd/header.jpg?t=1786538539" alt="Agent 64: Spies Never Die 游戏封面" width="180"></a><br>
-      <strong>10. Agent 64: Spies Never Die</strong><br>
-      <sub><a href="games/Agent-64-Spies-Never-Die/">查看详情（10 次下载）</a></sub>
+      <a href="games/Deep-Sleep-Trilogy/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1146510/header.jpg?t=1726580656" alt="Deep Sleep Trilogy 游戏封面" width="180"></a><br>
+      <strong>10. Deep Sleep Trilogy</strong><br>
+      <sub><a href="games/Deep-Sleep-Trilogy/">查看详情（11 次下载）</a></sub>
     </td>
   </tr>
 </table>
