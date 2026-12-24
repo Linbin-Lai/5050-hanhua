@@ -27,7 +27,7 @@
     <td align="center" width="20%">
       <a href="games/Endacopia/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2684630/8b5af90a03ce4cc33653c50a998387e3e9082103/header.jpg?t=1786381683" alt="Endacopia 游戏封面" width="180"></a><br>
       <strong>2. Endacopia</strong><br>
-      <sub><a href="games/Endacopia/">查看详情（142 次下载）</a></sub>
+      <sub><a href="games/Endacopia/">查看详情（143 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Tenebris-Somnia/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121510/61f3fb4ddb5387876aa498f621386e1d4442c219/header.jpg?t=1792175122" alt="Tenebris Somnia 游戏封面" width="180"></a><br>
@@ -52,14 +52,14 @@
       <sub><a href="games/Poop-Killer-The-Golden-Fart/">查看详情（41 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
-      <a href="games/Unusual-Tales-After-Bark/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4516880/1a00f0306b6506b19b27984a971f266af2e3f6c5/header.jpg?t=1786737888" alt="Unusual Tales: After Bark 游戏封面" width="180"></a><br>
-      <strong>7. Unusual Tales: After Bark</strong><br>
-      <sub><a href="games/Unusual-Tales-After-Bark/">查看详情（22 次下载）</a></sub>
+      <a href="games/CULTIC/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684930/84bebc2b3ecb36d4ec0ad3aea5126bc0666a9029/header.jpg?t=1786717270" alt="CULTIC 游戏封面" width="180"></a><br>
+      <strong>7. CULTIC</strong><br>
+      <sub><a href="games/CULTIC/">查看详情（23 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
-      <a href="games/CULTIC/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684930/84bebc2b3ecb36d4ec0ad3aea5126bc0666a9029/header.jpg?t=1786717270" alt="CULTIC 游戏封面" width="180"></a><br>
-      <strong>8. CULTIC</strong><br>
-      <sub><a href="games/CULTIC/">查看详情（21 次下载）</a></sub>
+      <a href="games/Unusual-Tales-After-Bark/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4516880/1a00f0306b6506b19b27984a971f266af2e3f6c5/header.jpg?t=1786737888" alt="Unusual Tales: After Bark 游戏封面" width="180"></a><br>
+      <strong>8. Unusual Tales: After Bark</strong><br>
+      <sub><a href="games/Unusual-Tales-After-Bark/">查看详情（22 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/The-Skin-Stapler/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4310610/5147848411ce0dfd06d88513572a98e334a3fd74/header.jpg?t=1786367666" alt="The Skin Stapler（缝皮杀手） 游戏封面" width="180"></a><br>
