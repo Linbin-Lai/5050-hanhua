@@ -35,14 +35,14 @@
       <sub><a href="games/Tenebris-Somnia/">查看详情（100 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
-      <a href="games/Giggleland/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370490/b11309f0d80c4e425b070dbaafd45acdf3b8e33b/header_alt_assets_0.jpg?t=1794319433" alt="Giggleland（危笑乐园） 游戏封面" width="180"></a><br>
-      <strong>4. Giggleland（危笑乐园）</strong><br>
-      <sub><a href="games/Giggleland/">查看详情（56 次下载）</a></sub>
+      <a href="games/Poop-Killer-The-Golden-Fart/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173660/ac524212c21a5496dde13e365e85daa88a248265/header.jpg?t=1793394023" alt="Poop Killer - The Golden Fart（大便杀手：黄金之屁） 游戏封面" width="180"></a><br>
+      <strong>4. Poop Killer - The Golden Fart（大便杀手：黄金之屁）</strong><br>
+      <sub><a href="games/Poop-Killer-The-Golden-Fart/">查看详情（58 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
-      <a href="games/Poop-Killer-The-Golden-Fart/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173660/ac524212c21a5496dde13e365e85daa88a248265/header.jpg?t=1793394023" alt="Poop Killer - The Golden Fart（大便杀手：黄金之屁） 游戏封面" width="180"></a><br>
-      <strong>5. Poop Killer - The Golden Fart（大便杀手：黄金之屁）</strong><br>
-      <sub><a href="games/Poop-Killer-The-Golden-Fart/">查看详情（55 次下载）</a></sub>
+      <a href="games/Giggleland/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370490/b11309f0d80c4e425b070dbaafd45acdf3b8e33b/header_alt_assets_0.jpg?t=1794319433" alt="Giggleland（危笑乐园） 游戏封面" width="180"></a><br>
+      <strong>5. Giggleland（危笑乐园）</strong><br>
+      <sub><a href="games/Giggleland/">查看详情（56 次下载）</a></sub>
     </td>
   </tr>
   <tr>
@@ -54,7 +54,7 @@
     <td align="center" width="20%">
       <a href="games/CULTIC/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684930/84bebc2b3ecb36d4ec0ad3aea5126bc0666a9029/header.jpg?t=1786717270" alt="CULTIC 游戏封面" width="180"></a><br>
       <strong>7. CULTIC</strong><br>
-      <sub><a href="games/CULTIC/">查看详情（36 次下载）</a></sub>
+      <sub><a href="games/CULTIC/">查看详情（39 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Unusual-Tales-After-Bark/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4516880/1a00f0306b6506b19b27984a971f266af2e3f6c5/header.jpg?t=1786737888" alt="Unusual Tales: After Bark 游戏封面" width="180"></a><br>
