@@ -32,17 +32,17 @@
     <td align="center" width="20%">
       <a href="games/Tenebris-Somnia/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121510/61f3fb4ddb5387876aa498f621386e1d4442c219/header.jpg?t=1792175122" alt="Tenebris Somnia 游戏封面" width="180"></a><br>
       <strong>3. Tenebris Somnia</strong><br>
-      <sub><a href="games/Tenebris-Somnia/">查看详情（101 次下载）</a></sub>
+      <sub><a href="games/Tenebris-Somnia/">查看详情（102 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Poop-Killer-The-Golden-Fart/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173660/ac524212c21a5496dde13e365e85daa88a248265/header.jpg?t=1793394023" alt="Poop Killer - The Golden Fart（大便杀手：黄金之屁） 游戏封面" width="180"></a><br>
       <strong>4. Poop Killer - The Golden Fart（大便杀手：黄金之屁）</strong><br>
-      <sub><a href="games/Poop-Killer-The-Golden-Fart/">查看详情（64 次下载）</a></sub>
+      <sub><a href="games/Poop-Killer-The-Golden-Fart/">查看详情（65 次下载）</a></sub>
     </td>
     <td align="center" width="20%">
       <a href="games/Giggleland/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3370490/b11309f0d80c4e425b070dbaafd45acdf3b8e33b/header_alt_assets_0.jpg?t=1794319433" alt="Giggleland（危笑乐园） 游戏封面" width="180"></a><br>
       <strong>5. Giggleland（危笑乐园）</strong><br>
-      <sub><a href="games/Giggleland/">查看详情（57 次下载）</a></sub>
+      <sub><a href="games/Giggleland/">查看详情（60 次下载）</a></sub>
     </td>
   </tr>
   <tr>
